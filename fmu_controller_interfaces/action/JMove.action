@@ -1,0 +1,12 @@
+ # Goal
+float64 target_teta1
+float64 target_teta2
+---
+# Result
+bool success
+float64 final_teta1
+float64 final_teta2
+---
+# Feedback
+float64 error_teta1
+float64 error_teta2
