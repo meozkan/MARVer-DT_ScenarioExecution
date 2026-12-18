@@ -24,8 +24,8 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
-            'fmu_node = fmu_controller.fmu_node:main',
-            'fmu_action_server = fmu_controller.fmu_controller_action_server:main',
+            'fmu_node = fmu_controller.fmu_node_for_two_link_scara:main',
+            'fmu_action_server = fmu_controller.fmu_controller_action_server_for_two_link_scara:main',
         ],
     },
 )
